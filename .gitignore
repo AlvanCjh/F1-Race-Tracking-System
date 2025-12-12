@@ -1,0 +1,21 @@
+# .gitignore
+
+# Python compilation files
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Environment Variables (Protect your secrets/configs)
+.env
+
+# FastF1 Cache (Do not upload race data to GitHub)
+cache_data/
+cache/
+
+# IDE settings
+.vscode/
+.idea/
