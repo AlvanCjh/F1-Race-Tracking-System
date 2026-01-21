@@ -1,3 +1,5 @@
+<img width="1919" height="1079" alt="Screenshot 2026-01-21 151641" src="https://github.com/user-attachments/assets/752ec17a-bccf-41b3-af1d-302ad44e531c" />
+
 # F1 Race Replay Visualization 
 
 A Python tool that visualizes Formula 1 races using official telemetry data. It generates a "live" replay map with a working lap counter, driver positions, and a finishing order leaderboard.
